@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/EonTimer-dev/pr-300/sw.js', { scope: '/EonTimer-dev/pr-300/' })})}
